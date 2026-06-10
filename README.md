@@ -3,7 +3,7 @@
 A Spring Boot REST API project for managing employee records using MongoDB.
 This project allows users to perform CRUD (Create, Read, Update, Delete) operations on employee data.
 
----
+
 
 # Features
 
@@ -17,7 +17,7 @@ This project allows users to perform CRUD (Create, Read, Update, Delete) operati
 * Layered Architecture
 * Maven Project Structure
 
----
+
 
 # Technologies Used
 
@@ -30,7 +30,6 @@ This project allows users to perform CRUD (Create, Read, Update, Delete) operati
 * Lombok
 * Validation API
 
----
 
 # Project Structure
 
@@ -65,7 +64,7 @@ Employee-Management-System/
 
 ---
 
-# ⚙️ Setup Instructions
+# Setup Instructions
 
 ## Clone Repository
 
